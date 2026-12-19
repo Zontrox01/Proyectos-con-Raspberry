@@ -3,7 +3,7 @@
 
 Para facilitar el seguimiento del libro, todos los archivos de configuración, los guiones y comandos que aparecen a lo largo de las distintas etapas están disponibles en este repositorio público.
 
-## Cómo están hechos
+### Cómo están hechos
 
 Los archivos están organizados por temas en el mismo orden que en el libro. El lector puede consultarlos, copiarlos y pegarlos en su propio equipo, de modo que no tenga que teclear cada línea a mano ni preguntarse si una diferencia se debe a un error propio o a una variante del texto. 
 
@@ -20,7 +20,7 @@ Los comandos de la tabla de actualizaciones de 4.8.3, convertidos en un bloque c
 Algunos comandos que en el libro solo aparecían dentro del texto: cat de la clave de TFA, sudo shutdown -h now antes de la imagen de la SD, la edición de config.php de Moodle, docker stats y dpkg --configure -a.
 Un cd en un punto de Drupal donde, siguiendo el libro paso a paso, el lector estaría en otra carpeta y el comando fallaría.
 
-## Lo que debes revisar
+### Lo que debes revisar
 
 Orden de pegado: están en el orden del libro. Quien los copie seguidos debe tener en cuenta que algunos comandos se ejecutan en la carpeta fijada por un cd anterior.
 Valores de ejemplo: siguen siendo los del libro (usuario, 192.168.1.50, midominio.duckdns.org, CONTRASEÑA...). El lector tendrá que sustituirlos, como en el libro.
